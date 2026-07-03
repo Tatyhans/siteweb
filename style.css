@@ -1,0 +1,413 @@
+/* Réinitialisation de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* --- TOUT EN HAUT DE TON FICHIER CSS --- */
+body {
+    background-image: url("fond.png");
+    background-size: 100% 70vh;       /* 100% de largeur, 25% de la hauteur de l'écran */
+    background-position: top center;  /* Aligne l'image tout en haut */
+    background-repeat: no-repeat;
+    
+    background-color: #f4f4f9;        /* Couleur douce pour le reste de la page */
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+/* Header & Menu de Navigation */
+header {
+    background-color: #1e293b;
+    color: #fff;
+    padding: 10px 0; /* Un peu moins de rembourrage */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar {
+    width: 85%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 13px; /* Espace entre le logo et le texte MNA.jm */
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* C'EST CETTE ZONE QUI CORRIGE LA TAILLE DE TON LOGO */
+.logo img {
+    width: 60px;         /* Taille parfaite pour un menu (environ 1/4 de la hauteur du header) */
+    height: 60px;        /* Force un carré parfait */
+    object-fit: cover;   /* Évite de déformer l'image */
+    border-radius: 50%;  /* Rend le fond marbre/blanc parfaitement rond pour aller avec le logo */
+    border: 2px solid #38bdf8; /* Un petit contour bleu moderne pour rappeler le style classique */
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover, nav ul li a.active {
+    color: #38bdf8;
+    font-weight: bold;
+}
+/* Conteneur Principal (Hero section) */
+.hero-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* Carte de présentation */
+.profile-card {
+    background: #ffffff;
+    max-width: 650px;
+    width: 100%;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.image-container {
+    margin-bottom: 20px;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #38bdf8;
+}
+
+h1 {
+    font-size: 1.8rem;
+    color: #0f172a;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 1rem;
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+.separator {
+    border: 0;
+    height: 1px;
+    background: #e2e8f0;
+    margin: 20px 0;
+}
+
+/* Texte de présentation */
+.presentation-text h2 {
+    font-size: 1.3rem;
+    color: #1e293b;
+    margin-bottom: 15px;
+}
+
+.presentation-text p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #475569;
+    text-align: justify;
+}
+
+/* Bouton Me Contacter */
+.action-button {
+    margin-top: 30px;
+}
+
+.btn-contact {
+    display: inline-block;
+    background-color: #38bdf8;
+    color: #ffffff;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 6px rgba(56, 189, 248, 0.2);
+}
+
+.btn-contact:hover {
+    background-color: #0ea5e9;
+    transform: translateY(-2px);
+}
+
+/* Pied de page */
+footer {
+    background-color: #0f172a;
+    color: #94a3b8;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.9rem;
+}
+/* --- Style pour la photo de profil circulaire --- */
+.profile-image-container {
+    display: flex;
+    justify-content: center; /* Centre la photo horizontalement au milieu */
+    margin-bottom: 20px;     /* Crée un espace propre au-dessus de ton nom */
+}
+
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;        /* Rend la photo parfaitement ronde */
+    object-fit: cover;         /* Empêche la photo de se déformer */
+    border: 3px solid #38bdf8;   /* Ajoute une bordure bleue moderne */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Ajoute une ombre élégante */
+}
+/* --- Style pour les icônes de réseaux sociaux dans la Navbar --- */
+.nav-socials {
+    display: flex;
+    gap: 15px;          /* Espace entre chaque icône */
+    align-items: center;
+}
+
+.nav-socials a {
+    color: #0cbeeb;     /* Même couleur grise/blanche que tes liens de menu */
+    font-size: 1.2rem;  /* Taille idéale pour les icônes */
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+/* Effet visuel quand tu passes la souris dessus */
+.nav-socials a:hover {
+    color: #38bdf8;     /* Devient bleu ciel, assorti à ton thème */
+    transform: scale(1.1); /* Grossit très légèrement pour un effet dynamique */
+}
+/* --- Section Compétences et Barres de Progrès --- */
+.skills-section {
+    width: 100%;
+    margin-top: 30px;
+    text-align: left;
+}
+
+.skills-section h2 {
+    text-align: center;
+    color: #1e293b;
+    margin-bottom: 20px;
+    font-size: 1.4rem;
+}
+
+.skill-box {
+    width: 100%;
+    margin: 15px 0;
+}
+
+.skill-box .title {
+    display: block;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 5px;
+}
+
+/* Le fond gris de la barre */
+.skill-bar {
+    height: 12px;
+    width: 100%;
+    background-color: #e2e8f0;
+    border-radius: 6px;
+    overflow: hidden;
+    position: relative;
+}
+
+/* La couleur de remplissage commune */
+.skill-bar .per {
+    height: 100%;
+    display: block;
+    background-color: #38bdf8; /* Le bleu ciel de ton thème */
+    border-radius: 6px;
+    animation: progress 1.5s ease-in-out forwards;
+}
+
+/* --- Définition du niveau de progression de chaque compétence --- */
+.HTML-CSS { width: 85%; }
+.developpement { width: 75%; }
+.linux { width: 70%; }
+.sql { width: 60%; }
+
+/* Animation pour un effet de chargement fluide à l'ouverture */
+@keyframes progress {
+    from { width: 0%; }
+}
+/* --- Section Grille de Projets --- */
+.subtitle-page {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 30px;
+    font-size: 0.95rem;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.project-item {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Effet au survol d'un projet */
+.project-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+    border-color: #38bdf8;
+}
+
+.project-icon {
+    font-size: 2rem;
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.project-item h3 {
+    font-size: 1.1rem;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.project-item p {
+    font-size: 0.88rem;
+    color: #475569;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+/* Petit badge de langage */
+.badge {
+    display: inline-block;
+    background-color: #e0f2fe;
+    color: #0369a1;
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 12px;
+}
+/* Badge pour le projet Électricité */
+.badge-elec {
+    display: inline-block;
+    background-color: #fef3c7; /* Fond jaune clair */
+    color: #d97706;            /* Texte orange foncé/marron */
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 12px;
+}
+
+/* Badge pour le projet Hardware/Matériel */
+.badge-tech {
+    display: inline-block;
+    background-color: #f3e8ff; /* Fond violet clair */
+    color: #7c3aed;            /* Texte violet foncé */
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 12px;
+}
+/* --- Style pour le Formulaire de Contact --- */
+.contact-form {
+    width: 100%;
+    margin-top: 20px;
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #334155;
+}
+
+/* Style des champs de texte et email */
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    background-color: #f8fafc;
+    font-family: inherit;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    box-sizing: border-box; /* Évite que les champs dépassent de la carte */
+}
+
+/* Effet quand l'utilisateur clique dans un champ */
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
+    outline: none;
+}
+/* --- CODE TOUT EN BAS DE TON STYLE.CSS --- */
+
+@media (max-width: 768px) {
+    
+    /* 1. On empile les éléments de la Navbar verticalement au lieu de les laisser alignés */
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .navbar ul {
+        flex-direction: column; /* Les menus Accueil, Compétences... se mettent les uns sous les autres */
+        gap: 10px;
+        padding: 0;
+    }
+
+    /* 2. On force la carte centrale à prendre plus de place sur un petit écran */
+    .profile-card {
+        width: 95%; /* Prend presque tout l'écran du téléphone pour ne pas être écrasée */
+        padding: 15px;
+    }
+
+    /* 3. On force la grille de projets à n'afficher qu'une seule colonne sur mobile */
+    .projects-grid {
+        grid-template-columns: 1fr; /* Un seul projet par ligne, ultra lisible au doigt */
+    }
+}
